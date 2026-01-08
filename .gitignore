@@ -1,0 +1,25 @@
+# Java compiled files
+*.class
+
+# Logs
+*.log
+
+# IDE config directories
+.idea/
+.vscode/
+*.iml
+
+# Build output folders
+bin/
+out/
+build/
+target/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.bak
+*.swp
